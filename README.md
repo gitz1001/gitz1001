@@ -1,13 +1,12 @@
 ![Header](./github-header-banner.png)
 
-# 👋 Hi, I'm Edgar Baobaoen Jr.
+# 👋 Hi, I'm Edgar
 
 ### Data Science & Business Analytics • Full-Stack Development • Data-Driven Solutions
 
 I build **data-driven software, dashboards, and business solutions** that turn data into useful insights and better decisions.
 
 🎓 **BS Information Technology — Data Science & Business Analytics**  
-🏆 **Cum Laude Graduate**  
 💻 **Data Analytics • Business Analytics • Sports Analytics • Full-Stack Development • AI**
 
 > **Data → Insight → Decision**
@@ -61,73 +60,7 @@ I build **data-driven software, dashboards, and business solutions** that turn d
 **Sports Analytics** • **Financial Markets** • **Business Intelligence**  
 **Full-Stack Applications** • **AI Applications** • **Automation**
 
-# 🚀 Projects
-
-## 📊 Data Science & Analytics
-
-### 🔹 [TrendLine Retail Dashboard](https://hadukin.shinyapps.io/TrendLine-Dashboard)
-
-Interactive **R Shiny dashboard** for retail trend analysis, visualization, and KPI exploration.
-
-![Status](https://img.shields.io/badge/Status-Deployed-brightgreen)
-![Tech](https://img.shields.io/badge/R-Shiny-276DC3)
-![Analytics](https://img.shields.io/badge/Data-Trend%20Analysis-blue)
-
-<img src="./TrendLine-Dashboard.png" alt="TrendLine Dashboard" width="500"/>
-
 ---
-
-### 🔹 [Power BI Sales Performance Dashboard](https://github.com/gitz1001/Online-Retail-Insights-and-Trends--Power-BI)
-
-Business intelligence project analyzing **sales performance, customer behavior, trends, and KPIs**.
-
-![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
-![Tech](https://img.shields.io/badge/Power%20BI-DataViz-F2C811)
-![DB](https://img.shields.io/badge/SQL-Database-blue)
-
-<img src="./Sales Dashboard.png" alt="Power BI Sales Dashboard" width="500"/>
-
----
-
-## 💻 Full-Stack Development & Business Systems
-
-### 🔹 VarSight
-
-A data-driven **sports performance and management system** designed to centralize varsity team information, attendance, training records, game statistics, and analytics.
-
-![Status](https://img.shields.io/badge/Status-Prototype-orange)
-![Analytics](https://img.shields.io/badge/Data-Sports%20Analytics-blue)
-![DB](https://img.shields.io/badge/PostgreSQL-Database-336791)
-
-<img src="./Varsight.png" alt="VarSight" width="500"/>
-
-**Focus:** Sports Analytics • Business Information Systems • Performance Analytics • Dashboards
-
----
-
-### 🔹 Inventory Management System
-
-Business system project focused on **system analysis, UML, DFDs, database design, and application development**.
-
-![Status](https://img.shields.io/badge/Status-In%20Progress-yellow)
-![Tech](https://img.shields.io/badge/Java-Development-blue)
-
-<img src="./inventory.png" alt="Inventory Management System" width="500"/>
-
----
-
-### 🔹 [Order Management Dashboard](https://hadukin.shinyapps.io/OMS-Prelims-Dashboard)
-
-Interactive **R Shiny order management dashboard** connected to MySQL.
-
-![Status](https://img.shields.io/badge/Status-Deployed-brightgreen)
-![Tech](https://img.shields.io/badge/R-Shiny-276DC3)
-![DB](https://img.shields.io/badge/MySQL-Database-orange)
-
-<img src="./OMS.png" alt="Order Management Dashboard" width="500"/>
-
----
-
 # 🧪 Hobby & Experimental Projects
 
 Projects built to explore technologies, ideas, and things I find interesting.
@@ -152,13 +85,11 @@ Building small projects around **web development, UI/UX, interactive experiences
 
 # 📜 Certifications & Credentials
 
-- 🏆 **Cum Laude Graduate**
 - ☁️ **Microsoft Azure Fundamentals — AZ-900**
 - 📊 **Microsoft Azure Data Fundamentals — DP-900**
 - 📋 **Google Project Management Professional Certificate**
 - 🌐 **Cisco Networking Academy Certifications**
 - 💻 **Coursera Professional Development Certificates**
-- 🏀 **UMak IT Skills Olympics 2025 — Participant**
 
 ---
 
@@ -176,12 +107,12 @@ Building small projects around **web development, UI/UX, interactive experiences
 ### 2026
 
 - ✅ Data Analytics
-- 🔄 Forecasting & Predictive Analytics
+- ✅ Forecasting & Predictive Analytics
 - 🔄 Statistical Techniques
-- 🔄 Business Intelligence & Dashboard Design
-- 🔄 KPI Design & Business Storytelling
+- ✅ Business Intelligence & Dashboard Design
+- ✅ KPI Design & Business Storytelling
 - 🔄 Automation & Scheduling
-- 🔄 Portfolio & Production Web Development
+- ✅ Portfolio & Production Web Development
 
 > I learn by **building projects, analyzing problems, and turning concepts into working systems.**
 
@@ -193,7 +124,7 @@ Building small projects around **web development, UI/UX, interactive experiences
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edgar-baobaoen-jr/)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-181717?logo=github&logoColor=white)](https://gitz1001.github.io/My-portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-181717?logo=github&logoColor=white)](https://www.edgarr.dev/)
 
 [![Notion](https://img.shields.io/badge/Portfolio-Notion-black?logo=notion&logoColor=white)](https://www.notion.so/c82c9882681441c9b48f6b280d359199?v=2cec3f058eac4e1398e20e50132aa783&source=copy_link)
 
